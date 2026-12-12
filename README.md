@@ -1,0 +1,7 @@
+# Online Carnatic Vocal archive
+
+Restored from Wayback captures of the original `onlinecarnaticvocal.com` site (2019–2022). The seven pages preserve the recovered text, page topics, testimonials, FAQ, historic contact details, and three YouTube embeds. This is an archive of the former site, separate from the current `carnaticvocal.com` website.
+
+The original design files, several gallery photographs, and homepage MP3 were not available in the archive or recovered website materials. Empty media spaces on the Gallery page identify these gaps. The old form backend is unavailable; the Contact form opens a prefilled email draft instead. The current responsive styling is a reconstruction, not an exact visual copy.
+
+Source captures: [Home](https://web.archive.org/web/20211220081515/http://onlinecarnaticvocal.com/), [About Music](https://web.archive.org/web/20220309165514/http://onlinecarnaticvocal.com/about-music.html), [About Us](https://web.archive.org/web/20220216014403/http://onlinecarnaticvocal.com/about-us.html), [About Classes](https://web.archive.org/web/20220310171204/http://onlinecarnaticvocal.com/about-class.html), [Gallery](https://web.archive.org/web/20220318221058/http://onlinecarnaticvocal.com/gallery.html), [FAQ](https://web.archive.org/web/20220420100721/http://onlinecarnaticvocal.com/faq.html), [Contact](https://web.archive.org/web/20220420100721/http://onlinecarnaticvocal.com/contact.html).
